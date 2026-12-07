@@ -1,0 +1,22 @@
+{
+	"_nota": "Guion del reel 'El vecino del 4B' (historia original, tema libre). Mismo formato que la referencia del creador (Instagram DgnUHfCx-Le: personajes de bloque, cortes rápidos ~27/min, diálogos entre varios personajes, subtítulo amarillo de una palabra). 'personaje' dice quién habla; el audio se graba en este orden.",
+	"idioma": "es-419",
+	"escenas": [
+		{"id": "edificio", "personaje": "PROTA", "texto": "Este es mi edificio. Y este es mi vecino del cuatro B. El tipo más raro que conozco."},
+		{"id": "raro", "personaje": "PROTA", "texto": "Nunca parpadea. Riega sus plantas a las tres de la mañana. Y siempre, siempre, lleva el mismo abrigo."},
+		{"id": "saludo", "personaje": "VECINO", "texto": "Buenas noches, vecino. Qué lindo clima para regar."},
+		{"id": "hora", "personaje": "PROTA", "texto": "Son las tres de la mañana. Así que decidí investigar."},
+		{"id": "dias", "personaje": "PROTA", "texto": "Día uno: compra doce panes y treinta jugos de caja. Día dos: se ríe solo... en tres voces distintas."},
+		{"id": "risa", "personaje": "VECINO", "texto": "Jajaja... jejeje... jijiji."},
+		{"id": "puerta", "personaje": "PROTA", "texto": "Día tres: dejó la puerta abierta. Ok... solo voy a mirar un poquito."},
+		{"id": "grito", "personaje": "NINO", "texto": "¡Oye! ¡Te dije que cerraras la puerta!"},
+		{"id": "quien", "personaje": "PROTA", "texto": "¿Quién dijo eso?"},
+		{"id": "excusa", "personaje": "NINO", "texto": "Eh... somos un adulto. Un adulto normal. Con trabajo."},
+		{"id": "revela", "personaje": "PROTA", "texto": "¡Son tres niños en un abrigo!"},
+		{"id": "huida", "personaje": "NINO", "texto": "¡Plan B! ¡Corran!"},
+		{"id": "persecucion", "personaje": "PROTA", "texto": "Los perseguí por todo el edificio... hasta la azotea."},
+		{"id": "ruego", "personaje": "NINO", "texto": "Por favor, no le digas a nadie. Solo queríamos vivir solos y cenar cereal."},
+		{"id": "secreto", "personaje": "PROTA", "texto": "Tranquilos. Su secreto está a salvo conmigo. Porque yo también tengo uno."},
+		{"id": "giro", "personaje": "GATO", "texto": "Miau."}
+	]
+}
