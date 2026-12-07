@@ -8,6 +8,7 @@ import {Personajes3D} from './borradores/Personajes3D';
 import {FinanzasTresD, DURACION_FINANZAS} from './borradores/FinanzasTresD';
 import {FinanzasNarrado, FPS_NARRADO, RUTA_NARRACION, type Narracion, type PropsNarrado} from './borradores/FinanzasNarrado';
 import {staticFile} from 'remotion';
+import {VecinoNarrado, FPS_VECINO, RUTA_NARRACION_VECINO, type PropsVecino} from './borradores/VecinoNarrado';
 import {DetectiveNarrado, FPS_DETECTIVE, RUTA_NARRACION_DETECTIVE, type PropsDetective} from './borradores/DetectiveNarrado';
 import {AlcanzaNarrado, FPS_ALCANZA, RUTA_NARRACION_ALCANZA, type PropsAlcanza} from './borradores/AlcanzaNarrado';
 
@@ -95,6 +96,27 @@ export const RemotionRoot: React.FC = () => (
 			return {
 				props: {narracion},
 				durationInFrames: narracion ? Math.ceil((narracion.duracion_s + 2.5) * FPS_DETECTIVE) : FPS_DETECTIVE * 10,
+			};
+		}}
+	/>
+	{/* Reel "El vecino del 4B": historia original con el formato de la referencia del creador. */}
+	<Composition
+		id="VecinoNarrado"
+		component={VecinoNarrado}
+		fps={FPS_VECINO}
+		width={1080}
+		height={1920}
+		durationInFrames={FPS_VECINO * 10}
+		defaultProps={{narracion: null} as PropsVecino}
+		calculateMetadata={async ({props}) => {
+			let narracion = props.narracion;
+			if (!narracion) {
+				const r = await fetch(staticFile(RUTA_NARRACION_VECINO));
+				narracion = r.ok ? ((await r.json()) as Narracion) : null;
+			}
+			return {
+				props: {narracion},
+				durationInFrames: narracion ? Math.ceil((narracion.duracion_s + 2.2) * FPS_VECINO) : FPS_VECINO * 10,
 			};
 		}}
 	/>
